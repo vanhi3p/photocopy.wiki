@@ -1,0 +1,13 @@
+Dịch vụ [cho thuê máy photocopy](http://chothuemayphotocopy.top/) tại Tp.HCM
+
+Hiện nay, nhu cầu sử dụng máy photocopy là rất cần thiết tại mọi cơ quan, doanh nghiệp. Máy photocopy luôn là một người bạn, một trợ lý đắc lực giúp giải quyết công việc nhanh chóng, hiệu quả.Ngoài chức năng sao chụp cơ bản là sao chụp tài liệu, máy photocopy còn kiêm nhiệm những chức năng khác như fax, email, scan.. Nhiều công việc được thực hiện trôi trãi chỉ trên một thiệt bị.Khi muốn sở hữu cho mình, các doanh nghiệp, tổ chức có thể chọn một trong hai hình thức thuê hoặc mua mới.Trong một số trường hợp việc thuê máy photocopy sẽ mang lại cho khách hàng nhiệu lợi ích và ngày càng có nhiều khách hàng tin dùng dịch vụ này của công ty thiết bị văn phòng Đại Nam.
+
+Sự tin tưởng của Khách hàng là niềm vui của chúng tôi 
+
+Nắm bắt được nhu cầu thuê máy photocopy ngày càng cao, Công ty chúng tôi đang mở rộng cung cấp dịch vụ cho thuê máy photocopy tại Bình Dương và các quận huyện nội ngoại thành TP. HCM, cùng các tỉnh lân cận như: Đồng Nai, Long An, Bình Dương… Với kho hàng lớn hơn 500m2 chúng tôi chúng cấp các mặt hàng đa dạng về mẫu mã, chủng loại. Đầy đủ những dòng máy photocopy giá rẻ đến cao cấp Ricoh,Toshiba.  Và căn cứ vào mục đích sử dụng và yêu cầu sử dụng của doanh nghiệp chúng tôi sẽ có hướng dẫn để quý khách có sự lựa chọn thật phù hợp nhất.
+
+Điều tuyệt vời nhất của dịch vụ cho thuê máy photocopy tại Đại Nam là khách hàng chỉ phải trả số tiền thuê đúng với nhu cầu sử dụng của mình. Khách hàng chỉ cần thanh toán số tiền thuê hàng tháng, còn mọi chi phí về vật tư thay thế, bảo trì, mực in thuộc về Đại Nam. Chúng tôi chịu trách nhiệm đảm bảo cho bạn luôn có một thiết bị hoạt động tốt trong suốt quá trình thuê. Hiện tại dịch vụ này của Đại Nam được cung cấp rộng rãi, không chỉ nội thành Hồ Chí Minh mà còn rộng khắp nhiều tỉnh thành khác như Đồng Nai, Bình Dương, Long An..v..v.. Đội ngũ kỷ thuật bảo trị tận nơi, nhanh chóng, nhiệt tình. Chắn chắn sẽ đem đến sự hài lòng. 
+
+Photocopy Đại Nam tự tin về chất lượng sản phẩm, sự chuyên nghiệp của đội ngũ nhân viên cùng mức giá thuê hợp lý nhất. Sự yên tâm của Khách hàng là tiêu chí hàng đầu hướng tới ở Đại Nam.
+
+Công ty thiết bị văn phòng Đại Nam cũng gửii lời cảm ơn đến những doanh nghiệp, cá nhân, những anh/chị đã tin dùng dịch vụ của chúng tôi. Chúng tôi hy vọng được lắng nghe quý khách hàng nhiều hơn để phục vụ tốt hơn nữa. Nếu có nhu cầu thuê máy photocopy giá rẻ hoặc góp ý xin gọi số hotline : 0907559589 , địa chỉ 195/7 đường D1,phường 25,Quận Bình Thạnh,TpHCM.
